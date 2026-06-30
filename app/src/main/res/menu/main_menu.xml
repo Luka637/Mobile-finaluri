@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- აპლიკაციის ქვედა ნავიგაციის მენიუ -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- მთავარი გვერდი -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <!-- ტრენდული თამაშები -->
+    <item
+        android:id="@+id/nav_trending"
+        android:icon="@drawable/ic_trending"
+        android:title="Trending" />
+
+    <!-- ფონური სურათები -->
+    <item
+        android:id="@+id/nav_wallpapers"
+        android:icon="@drawable/ic_gallery"
+        android:title="Wallpapers" />
+
+    <!-- კონტაქტი -->
+    <item
+        android:id="@+id/nav_contact"
+        android:icon="@drawable/ic_contact"
+        android:title="Contact" />
+</menu>

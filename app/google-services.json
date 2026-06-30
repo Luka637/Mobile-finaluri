@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "755077833284",
+    "project_id": "mobile-finaluri",
+    "storage_bucket": "mobile-finaluri.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755077833284:android:b0d1be60c2de10ee1f1211",
+        "android_client_info": {
+          "package_name": "com.example.finaluri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWSKe8lubKzdXIecWVsNeXmJp9T6jSot4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

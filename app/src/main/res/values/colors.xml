@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+<!-- ჩემი ფერები დამატებული -->
+    <color name="bg_start">#1F1C2C</color>
+    <color name="bg_end">#928DAB</color>
+    <color name="accent_gold">#FBB034</color>
+    <color name="highlight_yellow">#FFDD00</color>
+
+    <color name="card_bg_main">#28283C</color> <color name="card_bg_game">#232345</color>
+    <color name="input_field_bg">#25244E</color>
+
+    <color name="text_primary">#E6E7EC</color> <color name="text_white">#FFFFFF</color>
+    <color name="text_muted">#999999</color>
+</resources>

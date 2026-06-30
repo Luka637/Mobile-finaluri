@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- აპლიკაციის მთავარი ჩარჩოს დიზაინი -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_background">
+
+    <!-- ზედა პანელი აპლიკაციის სახელით -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/input_field_bg"
+        app:title="Game Center"
+        app:titleTextColor="@color/accent_gold"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- კონტეინერი, სადაც სხვადასხვა გვერდები (ფრაგმენტები) ჩაიტვირთება -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph" app:layout_constraintBottom_toTopOf="@+id/bottom_navigation"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
+
+    <!-- ქვედა ნავიგაციის მენიუ -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/input_field_bg"
+        android:minHeight="62dp"
+        app:itemIconSize="22dp"
+        app:itemIconTint="@color/accent_gold"
+        app:itemTextColor="@color/text_white"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:menu="@menu/main_menu" />
+
+    <!-- ჩატვირთვის ეკრანის დიზაინის შემოტანა. ნუ ჯერ ეს გამოჩნდება ახლაც -->
+    <include
+        layout="@layout/layout_loading_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/loading_screen" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
